@@ -216,6 +216,6 @@ Status di bawah ini adalah hasil pemeriksaan berkas repo — item yang buktinya 
 | Syarat | Bukti | Status |
 |---|---|---|
 | Dataset dari ≥ 3 sumber berbeda | Tabel *Sumber data* di atas; `data/register_data.csv`; `data/mentah/` | Terpenuhi — OSM, OSRM, BIG (parameter/geoid + kecamatan RBI via ArcGIS REST), Copernicus DEM; berkas DEMNAS masih belum diperoleh (gerbang login portal) |
-| Perangkat mata kuliah: QGIS | `qgis/tirta.qgz`, `qgis/tirta.qgs` | Terpenuhi — proyek QGIS ada dan kini memuat **8 layer** (fasilitas air, jalur pemodelan, titik validasi, sungai, tutupan lahan, kecamatan, batas kota, dan basemap OpenStreetMap); berkas gaya `.qml` saat ini tersedia untuk layer fasilitas (`qgis/fasilitas_air.qml`), belum per layer, dan tangkapan layar QGIS belum disertakan |
+| Perangkat mata kuliah: QGIS | `qgis/tirta.qgz`, `qgis/tirta.qgs` | Terpenuhi — proyek QGIS ada dan kini memuat **8 layer** (fasilitas air, jalur pemodelan, titik validasi, sungai, tutupan lahan, kecamatan, batas kota, dan basemap OpenStreetMap); berkas gaya `.qml` saat ini tersedia untuk layer fasilitas (`qgis/fasilitas_air.qml`), belum per layer, dan tangkapan layar QGIS belum disertakan. |
 
 ---
