@@ -187,10 +187,6 @@ Proyek QGIS dapat dibuka dari `qgis/tirta.qgz` untuk memeriksa layer dan gaya ya
 - **Cakupan fasilitas mengikuti kelengkapan OpenStreetMap** untuk Medan metropolitan — fasilitas air yang belum dipetakan di OSM tidak akan muncul, dan kelengkapan atribut OSM berbeda-beda antar-fitur (paling terasa pada atribut `name`: hanya 51 dari 558 fitur yang bernama, karena mayoritas fitur adalah tangki penyimpanan yang dipetakan komunitas tanpa nama).
 - **Data BIG diperoleh via ArcGIS REST publik** (kecamatan RBI: `data/kecamatan_big.geojson`) + **layanan WMS batas Kota Medan (Pemko Medan)**; **berkas DEMNAS masih belum** diperoleh (gerbang login portal), sehingga elevasi memakai Copernicus DEM + SRTM, dan batas kota di peta sementara memakai cadangan OpenStreetMap.
 
-## Checklist pemenuhan rubrik
-
-Status di bawah ini adalah hasil pemeriksaan berkas repo — item yang buktinya belum ada file-nya dinyatakan belum, bukan dianggap ada.
-
 ### Pemenuhan WebGIS
 
 | Kriteria (bobot) | Syarat | Bukti di repo | Status |
