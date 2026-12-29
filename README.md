@@ -1,6 +1,6 @@
 # TIRTA — Transformasi, Integrasi, dan Referensi Terpadu Air Bersih Kota Medan
 
-**WebGIS SDG 6 (Air Bersih dan Sanitasi Layak) — Jaringan Air Bersih Kota Medan**
+**WebGIS SDG 6 — Jaringan Air Bersih Kota Medan**
 
 Proyek SIG Web untuk mata kuliah Sistem Informasi Geografis.
 
