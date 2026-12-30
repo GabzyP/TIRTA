@@ -185,7 +185,7 @@ Proyek QGIS dapat dibuka dari `qgis/tirta.qgz` untuk memeriksa layer dan gaya ya
 - **Layer ID74 adalah simulasi terdokumentasi** (transformasi balik dari geometri WGS 84), bukan arsip pipa asli era 1990-an.
 - **Belum ada uji akurasi posisi independen.** Konsistensi transformasi datum dibuktikan lewat uji round-trip (residu maksimum 0,000004 m), tetapi RMSE/CE90 posisi terhadap titik kontrol atau citra referensi **belum tersedia** — tidak ada pengukuran GNSS geodetik maupun titik kontrol independen dalam proyek ini, dan angka itu tidak dikarang. Referensi uji klasifikasi adalah ESA WorldCover 2021 (produk klasifikasi global 10 m), **bukan survei lapangan**.
 - **Cakupan fasilitas mengikuti kelengkapan OpenStreetMap** untuk Medan metropolitan — fasilitas air yang belum dipetakan di OSM tidak akan muncul, dan kelengkapan atribut OSM berbeda-beda antar-fitur (paling terasa pada atribut `name`: hanya 51 dari 558 fitur yang bernama, karena mayoritas fitur adalah tangki penyimpanan yang dipetakan komunitas tanpa nama).
-- **Data BIG diperoleh via ArcGIS REST publik** (kecamatan RBI: `data/kecamatan_big.geojson`) + **layanan WMS batas Kota Medan (Pemko Medan)**; **berkas DEMNAS masih belum** diperoleh (gerbang login portal), sehingga elevasi memakai Copernicus DEM + SRTM, dan batas kota di peta sementara memakai cadangan OpenStreetMap.
+- **Data BIG diperoleh via ArcGIS REST publik** (kecamatan RBI: `data/kecamatan_big.geojson`) + **layanan WMS batas Kota Medan (Pemko Medan)**; **berkas DEMNAS masih belum** diperoleh (gerbang login portal), sehingga elevasi memakai Copernicus DEM + SRTM, dan batas kota di peta sementara memakai cadangan OpenStreetMap
 
 ### Pemenuhan WebGIS
 
