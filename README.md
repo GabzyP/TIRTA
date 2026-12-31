@@ -17,7 +17,7 @@ Jawaban TIRTA, ringkasnya:
 
 ## Cara menjalankan lokal
 
-Repo ini adalah situs statis (HTML/CSS/JS + GeoJSON), tidak butuh proses build.
+Repo ini adalah situs statis (HTML/CSS/JS + GeoJSON), tidak butuh proses build
 
 - **Di GitHub Pages** aplikasi langsung berfungsi — tidak perlu langkah tambahan apa pun.
 - **Di komputer lokal (Windows):** klik dua kali **`MULAI.bat`** di root repo ini. Berkas itu menyalakan server lokal dan membuka <http://localhost:8000/web/> di peramban secara otomatis.
